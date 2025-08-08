@@ -19,7 +19,7 @@ function App() {
       <div className="vnc-prompt">
         <form onSubmit={handleSubmit}>
           <label htmlFor="ngrok-subdomain">
-            Enter URL thing
+            Enter the URL thing
           </label>
           <input
             id="ngrok-subdomain"
@@ -30,7 +30,7 @@ function App() {
             autoFocus
             autoComplete="off"
           />
-          <button type="submit">Connect</button>
+          <button type="submit">Lets Go!!</button>
         </form>
       </div>
     );
