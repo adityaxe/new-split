@@ -69,7 +69,6 @@
   transition: background 0.2s, transform 0.15s;
 }
 .vnc-prompt button:hover {
-  background: linear-gradient(90deg, #3a3afc 0%, #646cff 100%);
   transform: translateY(-2px) scale(1.04);
 }
 
