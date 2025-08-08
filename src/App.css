@@ -1,0 +1,119 @@
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.vnc-prompt {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+  z-index: 1000;
+  animation: fadeIn 0.7s cubic-bezier(0.4,0,0.2,1);
+}
+
+.vnc-prompt form {
+  background: rgba(30, 32, 40, 0.98);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+  max-width: 90vw;
+  border: 1.5px solid rgba(255,255,255,0.08);
+  animation: fadeIn 1s cubic-bezier(0.4,0,0.2,1);
+}
+
+.vnc-prompt label {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.vnc-prompt input[type="text"] {
+  padding: 0.7em 1.2em;
+  border-radius: 8px;
+  border: 1.5px solid #444;
+  background: #23272f;
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px 0 rgba(31, 38, 135, 0.07);
+}
+.vnc-prompt input[type="text"]:focus {
+  border: 1.5px solid #646cff;
+  box-shadow: 0 0 0 2px #646cff33;
+}
+
+.vnc-prompt button {
+  padding: 0.7em 2.2em;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(90deg, #646cff 0%, #3a3afc 100%);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(31, 38, 135, 0.13);
+  transition: background 0.2s, transform 0.15s;
+}
+.vnc-prompt button:hover {
+  background: linear-gradient(90deg, #3a3afc 0%, #646cff 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.vnc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  height: 100vh;
+  width: 100vw;
+  gap: 0;
+}
+
+.vnc-cell {
+  border: 1px solid #ccc;
+  overflow: hidden;
+  background: #111;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.vnc-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #222;
+}
+
+.vnc-empty {
+  background: #222;
+}
